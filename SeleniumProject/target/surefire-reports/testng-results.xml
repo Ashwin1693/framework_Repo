@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-22T10:55:02 IST" name="Suite" finished-at="2026-01-22T10:55:02 IST" duration-ms="90">
+    <groups>
+    </groups>
+    <test started-at="2026-01-22T10:55:02 IST" name="Test" finished-at="2026-01-22T10:55:02 IST" duration-ms="90">
+      <class name="Pac1.ContactTest">
+        <test-method signature="createContactTest()[pri:0, instance:Pac1.ContactTest@595b007d]" started-at="2026-01-22T10:55:02 IST" name="createContactTest" finished-at="2026-01-22T10:55:02 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactTest -->
+        <test-method signature="modifyContactTest()[pri:0, instance:Pac1.ContactTest@595b007d]" started-at="2026-01-22T10:55:02 IST" name="modifyContactTest" finished-at="2026-01-22T10:55:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyContactTest -->
+      </class> <!-- Pac1.ContactTest -->
+      <class name="Pac2.copy.OrgTest">
+        <test-method signature="createOrgTest()[pri:0, instance:Pac2.copy.OrgTest@3a93b025]" started-at="2026-01-22T10:55:02 IST" name="createOrgTest" finished-at="2026-01-22T10:55:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgTest -->
+        <test-method signature="modifyOrgTest()[pri:0, instance:Pac2.copy.OrgTest@3a93b025]" started-at="2026-01-22T10:55:02 IST" name="modifyOrgTest" finished-at="2026-01-22T10:55:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyOrgTest -->
+      </class> <!-- Pac2.copy.OrgTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
